@@ -1,0 +1,52 @@
+Total Customers = COUNTROWS(customer_segments)
+
+Total Estimated Revenue = SUM(customer_segments[estimated_revenue])
+
+Average Credit Limit = AVERAGE(customer_segments[LIMIT_BAL])
+
+Average Utilization = AVERAGE(customer_segments[utilization_ratio])
+
+Default Rate = AVERAGE(customer_segments[default_next_month])
+
+High Risk Customers =
+CALCULATE(
+    COUNTROWS(customer_segments),
+    customer_segments[risk_segment] IN {"High Risk", "Critical Risk"}
+)
+
+High Value Customers =
+CALCULATE(
+    COUNTROWS(customer_segments),
+    customer_segments[value_segment] IN {"High Value", "Top Value"}
+)
+
+Churn Warning Count =
+CALCULATE(
+    COUNTROWS(customer_segments),
+    customer_segments[churn_probability_flag] = "High"
+)
+
+Revenue from Top 10% Customers =
+VAR RankedTable =
+    ADDCOLUMNS(
+        ALL(customer_segments[ID]),
+        "CustomerRevenue", CALCULATE(SUM(customer_segments[estimated_revenue]))
+    )
+RETURN
+SUMX(
+    TOPN(
+        INT(COUNTROWS(RankedTable) * 0.1),
+        RankedTable,
+        [CustomerRevenue], DESC
+    ),
+    [CustomerRevenue]
+)
+
+Revenue Share from Top 10% Customers =
+DIVIDE([Revenue from Top 10% Customers], [Total Estimated Revenue])
+
+High Value High Risk Exposure =
+CALCULATE(
+    COUNTROWS(customer_segments),
+    customer_segments[high_value_high_risk_flag] = 1
+)

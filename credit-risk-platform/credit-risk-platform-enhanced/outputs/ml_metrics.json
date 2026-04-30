@@ -1,0 +1,63 @@
+{
+  "rf_roc_auc": 0.6374,
+  "gb_roc_auc": 0.6239,
+  "rf_avg_precision": 0.8192,
+  "cv_mean_auc": 0.6256,
+  "cv_std_auc": 0.0081,
+  "train_size": 4000,
+  "test_size": 1000,
+  "default_rate": 0.7122,
+  "features_used": [
+    "LIMIT_BAL",
+    "AGE",
+    "PAY_1",
+    "PAY_2",
+    "PAY_3",
+    "PAY_4",
+    "PAY_5",
+    "PAY_6",
+    "avg_bill_amt",
+    "avg_pay_amt",
+    "utilization_ratio",
+    "payment_ratio",
+    "delinquency_avg",
+    "recent_bill_trend",
+    "recent_payment_trend",
+    "R_score",
+    "F_score",
+    "M_score",
+    "RFM_total",
+    "risk_score",
+    "repayment_severity",
+    "max_delinquency",
+    "credit_utilization_score",
+    "bill_payment_gap"
+  ],
+  "classification_report": {
+    "0": {
+      "precision": 0.3987138263665595,
+      "recall": 0.4305555555555556,
+      "f1-score": 0.41402337228714525,
+      "support": 288.0
+    },
+    "1": {
+      "precision": 0.7619738751814223,
+      "recall": 0.7373595505617978,
+      "f1-score": 0.7494646680942184,
+      "support": 712.0
+    },
+    "accuracy": 0.649,
+    "macro avg": {
+      "precision": 0.5803438507739909,
+      "recall": 0.5839575530586767,
+      "f1-score": 0.5817440201906818,
+      "support": 1000.0
+    },
+    "weighted avg": {
+      "precision": 0.6573549811227418,
+      "recall": 0.649,
+      "f1-score": 0.6528575749017813,
+      "support": 1000.0
+    }
+  }
+}

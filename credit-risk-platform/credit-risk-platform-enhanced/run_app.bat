@@ -1,0 +1,9 @@
+@echo off
+echo Installing dependencies...
+pip install -r requirements.txt
+echo.
+echo Running data pipeline...
+python -m src.run_pipeline
+echo.
+echo Launching Streamlit app...
+streamlit run app/streamlit_app.py

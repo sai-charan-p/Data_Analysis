@@ -1,0 +1,12 @@
+kpi_name,kpi_value
+Total Customers,5000.0
+Total Estimated Revenue,54173503.76
+Average Credit Limit,143310.0
+Average Utilization,0.6169
+Default Rate,0.7122
+High Risk Customers,4955.0
+High Value Customers,1898.0
+Churn Warning Count,1586.0
+Revenue from Top 10% Customers,20749478.15
+Revenue Share from Top 10% Customers,0.383
+High Value High Risk Exposure,1886.0

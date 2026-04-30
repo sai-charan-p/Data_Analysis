@@ -1,0 +1,20 @@
+{
+  "rows_processed": 5000,
+  "unique_customers": 5000,
+  "output_files": {
+    "dim_customers": "C:\\Users\\chara\\Downloads\\credit-risk-platform-enhanced\\credit-risk-platform-enhanced\\data\\processed\\dim_customers.csv",
+    "customer_segments": "C:\\Users\\chara\\Downloads\\credit-risk-platform-enhanced\\credit-risk-platform-enhanced\\data\\processed\\customer_segments.csv",
+    "cohort_summary": "C:\\Users\\chara\\Downloads\\credit-risk-platform-enhanced\\credit-risk-platform-enhanced\\data\\processed\\cohort_summary.csv",
+    "customer_monthly_behavior": "C:\\Users\\chara\\Downloads\\credit-risk-platform-enhanced\\credit-risk-platform-enhanced\\data\\processed\\customer_monthly_behavior.csv",
+    "kpi_summary": "C:\\Users\\chara\\Downloads\\credit-risk-platform-enhanced\\credit-risk-platform-enhanced\\outputs\\kpi_summary.csv",
+    "segment_summary": "C:\\Users\\chara\\Downloads\\credit-risk-platform-enhanced\\credit-risk-platform-enhanced\\outputs\\segment_summary.csv",
+    "risk_summary": "C:\\Users\\chara\\Downloads\\credit-risk-platform-enhanced\\credit-risk-platform-enhanced\\outputs\\risk_summary.csv",
+    "ml_predictions": "C:\\Users\\chara\\Downloads\\credit-risk-platform-enhanced\\credit-risk-platform-enhanced\\outputs\\ml_predictions.csv",
+    "ml_model_performance": "C:\\Users\\chara\\Downloads\\credit-risk-platform-enhanced\\credit-risk-platform-enhanced\\outputs\\ml_model_performance.png"
+  },
+  "ml_metrics": {
+    "rf_roc_auc": 0.6374,
+    "gb_roc_auc": 0.6239,
+    "cv_mean_auc": 0.6256
+  }
+}

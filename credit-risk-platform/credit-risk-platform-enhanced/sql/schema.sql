@@ -1,0 +1,27 @@
+-- Base customer analytics table
+CREATE TABLE credit_customers (
+    ID INT PRIMARY KEY,
+    AGE INT,
+    SEX_LABEL VARCHAR(20),
+    EDUCATION_LABEL VARCHAR(50),
+    MARRIAGE_LABEL VARCHAR(20),
+    LIMIT_BAL DECIMAL(18,2),
+    avg_bill_amt DECIMAL(18,2),
+    avg_pay_amt DECIMAL(18,2),
+    utilization_ratio DECIMAL(18,4),
+    payment_ratio DECIMAL(18,4),
+    R_score INT,
+    F_score INT,
+    M_score INT,
+    RFM_score VARCHAR(10),
+    RFM_total INT,
+    value_segment VARCHAR(30),
+    risk_score DECIMAL(18,2),
+    risk_segment VARCHAR(30),
+    churn_probability_flag VARCHAR(20),
+    default_next_month INT,
+    estimated_revenue DECIMAL(18,2),
+    high_value_high_risk_flag INT,
+    age_band VARCHAR(20),
+    utilization_band VARCHAR(20)
+);
